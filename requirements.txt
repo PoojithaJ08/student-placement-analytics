@@ -1,0 +1,3 @@
+# The notebook runs natively in Snowflake Notebooks (%sql cells).
+# matplotlib is the only Python dependency, used for the chart cells.
+matplotlib>=3.7.0

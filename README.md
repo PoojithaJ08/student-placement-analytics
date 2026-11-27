@@ -48,11 +48,14 @@ The goal: move beyond basic "who got placed?" reporting into **actionable insigh
 ## Project Structure
 
 ```
-├── student_placement_analysis.sql       # 8 standalone SQL analyses
-├── student_placement_analysis.ipynb     # Jupyter notebook with visualizations
-├── POWERBI_SETUP_GUIDE.md              # Power BI dashboard setup instructions
-├── README.md                           # This file
-└── .gitignore                          # Git ignore rules
+├── student_placement_career_success_dataset.csv  # Dataset: 25,000 records, 44 features
+├── student_placement_analysis.sql       # 8 standalone SQL analyses (Snowflake)
+├── student_placement_analysis.ipynb     # Snowflake notebook (SQL + Python cells)
+├── Student_Placement_Dashboard.pbix     # Power BI dashboard (3 pages)
+├── POWERBI_SETUP_GUIDE.md               # Power BI dashboard setup instructions
+├── requirements.txt                     # Python dependency for local chart work
+├── README.md                            # This file
+└── .gitignore                           # Git ignore rules
 ```
 
 ### Snowflake Views (created in `LEARN_SF.POWERBI_VIEWS`)
@@ -173,4 +176,5 @@ MIT License — feel free to use, modify, and distribute.
 
 ## Author
 
-Built with Snowflake + Cortex Code.
+Built by **Poojitha Krishna Jonnalagadda** — Senior SAP Consultant & Data Engineer
+[LinkedIn](https://linkedin.com/in/poojithaj11) · [GitHub](https://github.com/PoojithaJ08)
